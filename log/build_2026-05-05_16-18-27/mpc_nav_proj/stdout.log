@@ -1,0 +1,30 @@
+running develop
+running egg_info
+writing manifest file 'build/mpc_nav_proj/mpc_nav_proj.egg-info/SOURCES.txt'
+running build
+running build_py
+creating /home/suneerth/mpc_nav_proj_fixed/build/mpc_nav_proj/build
+creating /home/suneerth/mpc_nav_proj_fixed/build/mpc_nav_proj/build/lib
+creating /home/suneerth/mpc_nav_proj_fixed/build/mpc_nav_proj/build/lib/mpc_nav_proj
+copying mpc_nav_proj/obstacle_avoidance.py -> /home/suneerth/mpc_nav_proj_fixed/build/mpc_nav_proj/build/lib/mpc_nav_proj
+copying mpc_nav_proj/dynamic_obstacle_spawner.py -> /home/suneerth/mpc_nav_proj_fixed/build/mpc_nav_proj/build/lib/mpc_nav_proj
+copying mpc_nav_proj/__init__.py -> /home/suneerth/mpc_nav_proj_fixed/build/mpc_nav_proj/build/lib/mpc_nav_proj
+copying mpc_nav_proj/path_smoother.py -> /home/suneerth/mpc_nav_proj_fixed/build/mpc_nav_proj/build/lib/mpc_nav_proj
+copying mpc_nav_proj/mpc_controller.py -> /home/suneerth/mpc_nav_proj_fixed/build/mpc_nav_proj/build/lib/mpc_nav_proj
+running install
+running install_lib
+creating /home/suneerth/mpc_nav_proj_fixed/install/mpc_nav_proj/lib/python3.10/site-packages/mpc_nav_proj
+byte-compiling /home/suneerth/mpc_nav_proj_fixed/install/mpc_nav_proj/lib/python3.10/site-packages/mpc_nav_proj/obstacle_avoidance.py to obstacle_avoidance.cpython-310.pyc
+byte-compiling /home/suneerth/mpc_nav_proj_fixed/install/mpc_nav_proj/lib/python3.10/site-packages/mpc_nav_proj/dynamic_obstacle_spawner.py to dynamic_obstacle_spawner.cpython-310.pyc
+byte-compiling /home/suneerth/mpc_nav_proj_fixed/install/mpc_nav_proj/lib/python3.10/site-packages/mpc_nav_proj/__init__.py to __init__.cpython-310.pyc
+byte-compiling /home/suneerth/mpc_nav_proj_fixed/install/mpc_nav_proj/lib/python3.10/site-packages/mpc_nav_proj/path_smoother.py to path_smoother.cpython-310.pyc
+byte-compiling /home/suneerth/mpc_nav_proj_fixed/install/mpc_nav_proj/lib/python3.10/site-packages/mpc_nav_proj/mpc_controller.py to mpc_controller.cpython-310.pyc
+running install_data
+copying resource/mpc_nav_proj -> /home/suneerth/mpc_nav_proj_fixed/install/mpc_nav_proj/share/ament_index/resource_index/packages
+copying package.xml -> /home/suneerth/mpc_nav_proj_fixed/install/mpc_nav_proj/share/mpc_nav_proj
+copying launch/mpc_nav.launch.py -> /home/suneerth/mpc_nav_proj_fixed/install/mpc_nav_proj/share/mpc_nav_proj/launch
+copying waypoints/waypoints.yaml -> /home/suneerth/mpc_nav_proj_fixed/install/mpc_nav_proj/share/mpc_nav_proj/waypoints
+running install_egg_info
+Copying build/mpc_nav_proj/mpc_nav_proj.egg-info to /home/suneerth/mpc_nav_proj_fixed/install/mpc_nav_proj/lib/python3.10/site-packages/mpc_nav_proj-0.1.0-py3.10.egg-info
+running install_scripts
+writing list of installed files to '/home/suneerth/mpc_nav_proj_fixed/build/mpc_nav_proj/install.log'

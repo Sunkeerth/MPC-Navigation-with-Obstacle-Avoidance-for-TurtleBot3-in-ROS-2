@@ -1,0 +1,15 @@
+[0.000000] (-) TimerEvent: {}
+[0.006291] (mpc_nav_proj) JobQueued: {'identifier': 'mpc_nav_proj', 'dependencies': OrderedDict()}
+[0.006455] (mpc_nav_proj) JobStarted: {'identifier': 'mpc_nav_proj'}
+[0.099072] (-) TimerEvent: {}
+[0.199714] (-) TimerEvent: {}
+[0.300258] (-) TimerEvent: {}
+[0.401615] (-) TimerEvent: {}
+[0.502961] (-) TimerEvent: {}
+[0.603717] (-) TimerEvent: {}
+[0.705049] (-) TimerEvent: {}
+[0.806202] (-) TimerEvent: {}
+[0.906975] (-) TimerEvent: {}
+[1.008326] (-) TimerEvent: {}
+[1.032460] (mpc_nav_proj) JobEnded: {'identifier': 'mpc_nav_proj', 'rc': 0}
+[1.034937] (-) EventReactorShutdown: {}

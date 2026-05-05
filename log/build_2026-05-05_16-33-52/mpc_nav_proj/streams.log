@@ -1,0 +1,16 @@
+[2.118s] Invoking command in '/home/suneerth/mpc_nav_proj_fixed': PYTHONPATH=/home/suneerth/mpc_nav_proj_fixed/build/mpc_nav_proj/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/suneerth/mpc_nav_proj_fixed/install/mpc_nav_proj/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base build/mpc_nav_proj build --build-base /home/suneerth/mpc_nav_proj_fixed/build/mpc_nav_proj/build install --record /home/suneerth/mpc_nav_proj_fixed/build/mpc_nav_proj/install.log --single-version-externally-managed install_data
+[2.882s] running egg_info
+[2.891s] writing manifest file 'build/mpc_nav_proj/mpc_nav_proj.egg-info/SOURCES.txt'
+[2.891s] running build
+[2.891s] running build_py
+[2.892s] copying mpc_nav_proj/mpc_controller.py -> /home/suneerth/mpc_nav_proj_fixed/build/mpc_nav_proj/build/lib/mpc_nav_proj
+[2.892s] running install
+[2.894s] running install_lib
+[2.898s] byte-compiling /home/suneerth/mpc_nav_proj_fixed/install/mpc_nav_proj/lib/python3.10/site-packages/mpc_nav_proj/mpc_controller.py to mpc_controller.cpython-310.pyc
+[2.903s] running install_data
+[2.904s] running install_egg_info
+[2.908s] removing '/home/suneerth/mpc_nav_proj_fixed/install/mpc_nav_proj/lib/python3.10/site-packages/mpc_nav_proj-0.1.0-py3.10.egg-info' (and everything under it)
+[2.908s] Copying build/mpc_nav_proj/mpc_nav_proj.egg-info to /home/suneerth/mpc_nav_proj_fixed/install/mpc_nav_proj/lib/python3.10/site-packages/mpc_nav_proj-0.1.0-py3.10.egg-info
+[2.910s] running install_scripts
+[2.959s] writing list of installed files to '/home/suneerth/mpc_nav_proj_fixed/build/mpc_nav_proj/install.log'
+[3.011s] Invoked command in '/home/suneerth/mpc_nav_proj_fixed' returned '0': PYTHONPATH=/home/suneerth/mpc_nav_proj_fixed/build/mpc_nav_proj/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/suneerth/mpc_nav_proj_fixed/install/mpc_nav_proj/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base build/mpc_nav_proj build --build-base /home/suneerth/mpc_nav_proj_fixed/build/mpc_nav_proj/build install --record /home/suneerth/mpc_nav_proj_fixed/build/mpc_nav_proj/install.log --single-version-externally-managed install_data

@@ -1,0 +1,13 @@
+# Waypoints for TurtleBot3 MPC navigation test
+# Matches the hexagonal obstacle layout visible in Gazebo screenshots
+waypoints:
+  - {x:  0.0,  y:  0.0}
+  - {x:  1.0,  y:  0.0}
+  - {x:  2.0,  y:  0.5}
+  - {x:  2.5,  y:  1.5}
+  - {x:  2.0,  y:  2.5}
+  - {x:  1.0,  y:  3.0}
+  - {x:  0.0,  y:  2.5}
+  - {x: -0.5,  y:  1.5}
+  - {x:  0.0,  y:  0.5}
+  - {x:  0.0,  y:  0.0}

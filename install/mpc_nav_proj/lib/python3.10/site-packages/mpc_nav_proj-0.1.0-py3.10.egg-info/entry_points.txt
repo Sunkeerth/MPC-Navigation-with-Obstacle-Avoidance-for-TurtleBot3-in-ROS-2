@@ -1,0 +1,6 @@
+[console_scripts]
+dynamic_obstacle_spawner = mpc_nav_proj.dynamic_obstacle_spawner:main
+mpc_controller = mpc_nav_proj.mpc_controller:main
+obstacle_avoidance = mpc_nav_proj.obstacle_avoidance:main
+path_smoother = mpc_nav_proj.path_smoother:main
+

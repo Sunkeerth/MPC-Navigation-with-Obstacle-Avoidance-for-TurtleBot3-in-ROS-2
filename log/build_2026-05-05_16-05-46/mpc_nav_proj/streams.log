@@ -1,0 +1,18 @@
+[2.054s] Invoking command in '/home/suneerth/mpc_nav_proj_fixed/build/mpc_nav_proj': PYTHONPATH=/home/suneerth/mpc_nav_proj_fixed/build/mpc_nav_proj/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/suneerth/mpc_nav_proj_fixed/install/mpc_nav_proj/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/suneerth/mpc_nav_proj_fixed/build/mpc_nav_proj/build --no-deps symlink_data
+[2.887s] running develop
+[3.599s] running egg_info
+[3.600s] creating mpc_nav_proj.egg-info
+[3.602s] writing manifest file 'mpc_nav_proj.egg-info/SOURCES.txt'
+[3.606s] writing manifest file 'mpc_nav_proj.egg-info/SOURCES.txt'
+[3.610s] running build_ext
+[3.612s] running symlink_data
+[3.613s] creating /home/suneerth/mpc_nav_proj_fixed/install/mpc_nav_proj/share/ament_index
+[3.613s] creating /home/suneerth/mpc_nav_proj_fixed/install/mpc_nav_proj/share/ament_index/resource_index
+[3.613s] creating /home/suneerth/mpc_nav_proj_fixed/install/mpc_nav_proj/share/ament_index/resource_index/packages
+[3.614s] symbolically linking /home/suneerth/mpc_nav_proj_fixed/build/mpc_nav_proj/resource/mpc_nav_proj -> /home/suneerth/mpc_nav_proj_fixed/install/mpc_nav_proj/share/ament_index/resource_index/packages
+[3.614s] symbolically linking /home/suneerth/mpc_nav_proj_fixed/build/mpc_nav_proj/package.xml -> /home/suneerth/mpc_nav_proj_fixed/install/mpc_nav_proj/share/mpc_nav_proj
+[3.614s] creating /home/suneerth/mpc_nav_proj_fixed/install/mpc_nav_proj/share/mpc_nav_proj/launch
+[3.614s] symbolically linking /home/suneerth/mpc_nav_proj_fixed/build/mpc_nav_proj/launch/mpc_nav.launch.py -> /home/suneerth/mpc_nav_proj_fixed/install/mpc_nav_proj/share/mpc_nav_proj/launch
+[3.614s] creating /home/suneerth/mpc_nav_proj_fixed/install/mpc_nav_proj/share/mpc_nav_proj/waypoints
+[3.615s] symbolically linking /home/suneerth/mpc_nav_proj_fixed/build/mpc_nav_proj/waypoints/waypoints.yaml -> /home/suneerth/mpc_nav_proj_fixed/install/mpc_nav_proj/share/mpc_nav_proj/waypoints
+[3.676s] Invoked command in '/home/suneerth/mpc_nav_proj_fixed/build/mpc_nav_proj' returned '0': PYTHONPATH=/home/suneerth/mpc_nav_proj_fixed/build/mpc_nav_proj/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/suneerth/mpc_nav_proj_fixed/install/mpc_nav_proj/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/suneerth/mpc_nav_proj_fixed/build/mpc_nav_proj/build --no-deps symlink_data

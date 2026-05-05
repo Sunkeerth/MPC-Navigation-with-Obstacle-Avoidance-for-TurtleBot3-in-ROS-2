@@ -1,0 +1,59 @@
+[0.000000] (-) TimerEvent: {}
+[0.000351] (mpc_nav_proj) JobQueued: {'identifier': 'mpc_nav_proj', 'dependencies': OrderedDict()}
+[0.001036] (mpc_nav_proj) JobStarted: {'identifier': 'mpc_nav_proj'}
+[0.099598] (-) TimerEvent: {}
+[0.200150] (-) TimerEvent: {}
+[0.300554] (-) TimerEvent: {}
+[0.400917] (-) TimerEvent: {}
+[0.501379] (-) TimerEvent: {}
+[0.601794] (-) TimerEvent: {}
+[0.702219] (-) TimerEvent: {}
+[0.802618] (-) TimerEvent: {}
+[0.903028] (-) TimerEvent: {}
+[1.005270] (-) TimerEvent: {}
+[1.105767] (-) TimerEvent: {}
+[1.206314] (-) TimerEvent: {}
+[1.306768] (-) TimerEvent: {}
+[1.407164] (-) TimerEvent: {}
+[1.507646] (-) TimerEvent: {}
+[1.608035] (-) TimerEvent: {}
+[1.708434] (-) TimerEvent: {}
+[1.808851] (-) TimerEvent: {}
+[1.909390] (-) TimerEvent: {}
+[2.010023] (-) TimerEvent: {}
+[2.053871] (mpc_nav_proj) Command: {'cmd': ['/usr/bin/python3', '-W', 'ignore:setup.py install is deprecated', '-W', 'ignore:easy_install command is deprecated', 'setup.py', 'develop', '--editable', '--build-directory', '/home/suneerth/mpc_nav_proj_fixed/build/mpc_nav_proj/build', '--no-deps', 'symlink_data'], 'cwd': '/home/suneerth/mpc_nav_proj_fixed/build/mpc_nav_proj', 'env': {'GJS_DEBUG_TOPICS': 'JS ERROR;JS LOG', 'LESSOPEN': '| /usr/bin/lesspipe %s', 'LANGUAGE': 'en_IN:en', 'USER': 'suneerth', 'XDG_SESSION_TYPE': 'wayland', 'SHLVL': '1', 'LD_LIBRARY_PATH': '/usr/local/cuda-11.8/lib64:/usr/local/cuda-11.8/lib64:/usr/lib/x86_64-linux-gnu/gazebo-11/plugins:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib', 'HOME': '/home/suneerth', 'OLDPWD': '/home/suneerth/mpc_nav_proj_fixed', 'DESKTOP_SESSION': 'ubuntu', 'GIO_LAUNCHED_DESKTOP_FILE': '/usr/share/applications/terminator.desktop', 'ROS_PYTHON_VERSION': '3', 'GNOME_SHELL_SESSION_MODE': 'ubuntu', 'GTK_MODULES': 'gail:atk-bridge', 'MANAGERPID': '1813', 'SYSTEMD_EXEC_PID': '1983', 'DBUS_SESSION_BUS_ADDRESS': 'unix:path=/run/user/1000/bus', 'COLORTERM': 'truecolor', 'TERMINATOR_DBUS_NAME': 'net.tenshu.Terminator25ef4b219e3b005583550f2b0f9f990c3', 'GIO_LAUNCHED_DESKTOP_FILE_PID': '567017', 'IM_CONFIG_PHASE': '1', 'WAYLAND_DISPLAY': 'wayland-0', 'COLCON_PREFIX_PATH': '/home/suneerth/mpc_nav_proj_fixed/install:/home/suneerth/mpc_ws/install', 'ROS_DISTRO': 'humble', 'LOGNAME': 'suneerth', 'JOURNAL_STREAM': '8:11959', '_': '/usr/bin/colcon', 'ROS_VERSION': '2', 'XDG_SESSION_CLASS': 'user', 'USERNAME': 'suneerth', 'TERM': 'xterm-256color', 'GNOME_DESKTOP_SESSION_ID': 'this-is-deprecated', 'ROS_LOCALHOST_ONLY': '0', 'PATH': '/home/suneerth/mpc_nav_proj_fixed/install/mpc_nav_proj/bin:/opt/ros/humble/bin:/home/suneerth/.local/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/snap/bin', 'SESSION_MANAGER': 'local/suneerth-Lenovo-ideapad-330-15IKB:@/tmp/.ICE-unix/1959,unix/suneerth-Lenovo-ideapad-330-15IKB:/tmp/.ICE-unix/1959', 'INVOCATION_ID': '2e7d4db56bb34407801833b7ed1d4175', 'XDG_MENU_PREFIX': 'gnome-', 'GNOME_SETUP_DISPLAY': ':1', 'XDG_RUNTIME_DIR': '/run/user/1000', 'DISPLAY': ':0', 'TERMINATOR_DBUS_PATH': '/net/tenshu/Terminator2', 'LANG': 'en_IN', 'XDG_CURRENT_DESKTOP': 'ubuntu:GNOME', 'IBUS_DISABLE_SNOOPER': '1', 'XMODIFIERS': '@im=ibus', 'XDG_SESSION_DESKTOP': 'ubuntu', 'XAUTHORITY': '/run/user/1000/.mutter-Xwaylandauth.93IKO3', 'LS_COLORS': 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:', 'SSH_AGENT_LAUNCHER': 'gnome-keyring', 'SSH_AUTH_SOCK': '/run/user/1000/keyring/ssh', 'AMENT_PREFIX_PATH': '/home/suneerth/mpc_nav_proj_fixed/install/mpc_nav_proj:/home/suneerth/mpc_ws/install/mpc_nav_proj:/opt/ros/humble', 'SHELL': '/bin/bash', 'IGN_GAZEBO_SYSTEM_PLUGIN_PATH': '/usr/lib/x86_64-linux-gnu/ign-gazebo-6/plugins', 'TERMINATOR_UUID': 'urn:uuid:e2c9ce8c-965a-4763-b4bc-49f600dc7342', 'QT_ACCESSIBILITY': '1', 'GDMSESSION': 'ubuntu', 'LESSCLOSE': '/usr/bin/lesspipe %s %s', 'GJS_DEBUG_OUTPUT': 'stderr', 'QT_IM_MODULE': 'ibus', 'PWD': '/home/suneerth/mpc_nav_proj_fixed/build/mpc_nav_proj', 'QT_QPA_PLATFORM': 'xcb', 'TURTLEBOT3_MODEL': 'waffle', 'XDG_CONFIG_DIRS': '/etc/xdg/xdg-ubuntu:/etc/xdg', 'XDG_DATA_DIRS': '/usr/share/ubuntu:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop', 'PYTHONPATH': '/home/suneerth/mpc_nav_proj_fixed/build/mpc_nav_proj/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/suneerth/mpc_nav_proj_fixed/install/mpc_nav_proj/lib/python3.10/site-packages:/home/suneerth/mpc_nav_proj_fixed/build/mpc_nav_proj:/home/suneerth/mpc_nav_proj_fixed/install/mpc_nav_proj/lib/python3.10/site-packages:/home/suneerth/mpc_ws/build/mpc_nav_proj:/home/suneerth/mpc_ws/install/mpc_nav_proj/lib/python3.10/site-packages:/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages', 'COLCON': '1', 'VTE_VERSION': '6800', 'OPENCV_VIDEOIO_PRIORITY_BACKEND': 'V4L2'}, 'shell': False}
+[2.110205] (-) TimerEvent: {}
+[2.210567] (-) TimerEvent: {}
+[2.310993] (-) TimerEvent: {}
+[2.411564] (-) TimerEvent: {}
+[2.511929] (-) TimerEvent: {}
+[2.612256] (-) TimerEvent: {}
+[2.712654] (-) TimerEvent: {}
+[2.813094] (-) TimerEvent: {}
+[2.887936] (mpc_nav_proj) StdoutLine: {'line': b'running develop\n'}
+[2.913261] (-) TimerEvent: {}
+[3.013663] (-) TimerEvent: {}
+[3.114097] (-) TimerEvent: {}
+[3.214553] (-) TimerEvent: {}
+[3.314950] (-) TimerEvent: {}
+[3.415303] (-) TimerEvent: {}
+[3.515714] (-) TimerEvent: {}
+[3.600366] (mpc_nav_proj) StdoutLine: {'line': b'running egg_info\n'}
+[3.600641] (mpc_nav_proj) StdoutLine: {'line': b'creating mpc_nav_proj.egg-info\n'}
+[3.602522] (mpc_nav_proj) StdoutLine: {'line': b"writing manifest file 'mpc_nav_proj.egg-info/SOURCES.txt'\n"}
+[3.607297] (mpc_nav_proj) StdoutLine: {'line': b"writing manifest file 'mpc_nav_proj.egg-info/SOURCES.txt'\n"}
+[3.610512] (mpc_nav_proj) StdoutLine: {'line': b'running build_ext\n'}
+[3.613228] (mpc_nav_proj) StdoutLine: {'line': b'running symlink_data\n'}
+[3.613773] (mpc_nav_proj) StdoutLine: {'line': b'creating /home/suneerth/mpc_nav_proj_fixed/install/mpc_nav_proj/share/ament_index\n'}
+[3.613989] (mpc_nav_proj) StdoutLine: {'line': b'creating /home/suneerth/mpc_nav_proj_fixed/install/mpc_nav_proj/share/ament_index/resource_index\n'}
+[3.614203] (mpc_nav_proj) StdoutLine: {'line': b'creating /home/suneerth/mpc_nav_proj_fixed/install/mpc_nav_proj/share/ament_index/resource_index/packages\n'}
+[3.614603] (mpc_nav_proj) StdoutLine: {'line': b'symbolically linking /home/suneerth/mpc_nav_proj_fixed/build/mpc_nav_proj/resource/mpc_nav_proj -> /home/suneerth/mpc_nav_proj_fixed/install/mpc_nav_proj/share/ament_index/resource_index/packages\n'}
+[3.614769] (mpc_nav_proj) StdoutLine: {'line': b'symbolically linking /home/suneerth/mpc_nav_proj_fixed/build/mpc_nav_proj/package.xml -> /home/suneerth/mpc_nav_proj_fixed/install/mpc_nav_proj/share/mpc_nav_proj\n'}
+[3.615089] (mpc_nav_proj) StdoutLine: {'line': b'creating /home/suneerth/mpc_nav_proj_fixed/install/mpc_nav_proj/share/mpc_nav_proj/launch\n'}
+[3.615258] (mpc_nav_proj) StdoutLine: {'line': b'symbolically linking /home/suneerth/mpc_nav_proj_fixed/build/mpc_nav_proj/launch/mpc_nav.launch.py -> /home/suneerth/mpc_nav_proj_fixed/install/mpc_nav_proj/share/mpc_nav_proj/launch\n'}
+[3.615399] (mpc_nav_proj) StdoutLine: {'line': b'creating /home/suneerth/mpc_nav_proj_fixed/install/mpc_nav_proj/share/mpc_nav_proj/waypoints\n'}
+[3.615523] (mpc_nav_proj) StdoutLine: {'line': b'symbolically linking /home/suneerth/mpc_nav_proj_fixed/build/mpc_nav_proj/waypoints/waypoints.yaml -> /home/suneerth/mpc_nav_proj_fixed/install/mpc_nav_proj/share/mpc_nav_proj/waypoints\n'}
+[3.615788] (-) TimerEvent: {}
+[3.676832] (mpc_nav_proj) CommandEnded: {'returncode': 0}
+[3.706935] (mpc_nav_proj) JobEnded: {'identifier': 'mpc_nav_proj', 'rc': 0}
+[3.707577] (-) EventReactorShutdown: {}

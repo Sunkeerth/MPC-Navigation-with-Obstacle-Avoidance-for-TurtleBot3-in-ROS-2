@@ -1,0 +1,99 @@
+[0.787s] DEBUG:colcon:Command line arguments: ['/usr/bin/colcon', 'build']
+[0.787s] DEBUG:colcon:Parsed command line arguments: Namespace(log_base=None, log_level=None, verb_name='build', build_base='build', install_base='install', merge_install=False, symlink_install=False, test_result_base=None, continue_on_error=False, executor='parallel', parallel_workers=8, event_handlers=None, ignore_user_meta=False, metas=['./colcon.meta'], base_paths=['.'], packages_ignore=None, packages_ignore_regex=None, paths=None, packages_up_to=None, packages_up_to_regex=None, packages_above=None, packages_above_and_dependencies=None, packages_above_depth=None, packages_select_by_dep=None, packages_skip_by_dep=None, packages_skip_up_to=None, packages_select_build_failed=False, packages_skip_build_finished=False, packages_select_test_failures=False, packages_skip_test_passed=False, packages_select=None, packages_skip=None, packages_select_regex=None, packages_skip_regex=None, packages_start=None, packages_end=None, allow_overriding=[], cmake_args=None, cmake_target=None, cmake_target_skip_unavailable=False, cmake_clean_cache=False, cmake_clean_first=False, cmake_force_configure=False, ament_cmake_args=None, catkin_cmake_args=None, catkin_skip_building_tests=False, mixin_files=None, mixin=None, verb_parser=<colcon_mixin.mixin.mixin_argument.MixinArgumentDecorator object at 0x714c677b9cf0>, verb_extension=<colcon_core.verb.build.BuildVerb object at 0x714c678a7340>, main=<bound method BuildVerb.main of <colcon_core.verb.build.BuildVerb object at 0x714c678a7340>>, mixin_verb=('build',))
+[2.212s] Level 1:colcon.colcon_core.package_discovery:discover_packages(colcon_meta) check parameters
+[2.213s] Level 1:colcon.colcon_core.package_discovery:discover_packages(recursive) check parameters
+[2.213s] Level 1:colcon.colcon_core.package_discovery:discover_packages(ignore) check parameters
+[2.213s] Level 1:colcon.colcon_core.package_discovery:discover_packages(path) check parameters
+[2.213s] Level 1:colcon.colcon_core.package_discovery:discover_packages(colcon_meta) discover
+[2.213s] Level 1:colcon.colcon_core.package_discovery:discover_packages(recursive) discover
+[2.214s] INFO:colcon.colcon_core.package_discovery:Crawling recursively for packages in '/home/suneerth/mpc_nav_proj_fixed'
+[2.214s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['ignore', 'ignore_ament_install']
+[2.214s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'ignore'
+[2.215s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'ignore_ament_install'
+[2.215s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['colcon_pkg']
+[2.215s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'colcon_pkg'
+[2.215s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['colcon_meta']
+[2.215s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'colcon_meta'
+[2.215s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['ros']
+[2.215s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'ros'
+[2.394s] DEBUG:colcon.colcon_core.package_identification:Package '.' with type 'ros.ament_python' and name 'mpc_nav_proj'
+[2.395s] Level 1:colcon.colcon_core.package_discovery:discover_packages(recursive) using defaults
+[2.395s] Level 1:colcon.colcon_core.package_discovery:discover_packages(ignore) discover
+[2.395s] Level 1:colcon.colcon_core.package_discovery:discover_packages(ignore) using defaults
+[2.395s] Level 1:colcon.colcon_core.package_discovery:discover_packages(path) discover
+[2.395s] Level 1:colcon.colcon_core.package_discovery:discover_packages(path) using defaults
+[2.492s] Level 1:colcon.colcon_core.package_discovery:discover_packages(prefix_path) check parameters
+[2.493s] Level 1:colcon.colcon_core.package_discovery:discover_packages(prefix_path) discover
+[2.504s] DEBUG:colcon.colcon_installed_package_information.package_discovery:Found 1 installed packages in /home/suneerth/mpc_nav_proj_fixed/install
+[2.506s] DEBUG:colcon.colcon_installed_package_information.package_discovery:Found 1 installed packages in /home/suneerth/mpc_ws/install
+[2.517s] DEBUG:colcon.colcon_installed_package_information.package_discovery:Found 509 installed packages in /opt/ros/humble
+[2.532s] Level 1:colcon.colcon_core.package_discovery:discover_packages(prefix_path) using defaults
+[2.877s] Level 5:colcon.colcon_core.verb:set package 'mpc_nav_proj' build argument 'cmake_args' from command line to 'None'
+[2.878s] Level 5:colcon.colcon_core.verb:set package 'mpc_nav_proj' build argument 'cmake_target' from command line to 'None'
+[2.878s] Level 5:colcon.colcon_core.verb:set package 'mpc_nav_proj' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[2.878s] Level 5:colcon.colcon_core.verb:set package 'mpc_nav_proj' build argument 'cmake_clean_cache' from command line to 'False'
+[2.878s] Level 5:colcon.colcon_core.verb:set package 'mpc_nav_proj' build argument 'cmake_clean_first' from command line to 'False'
+[2.878s] Level 5:colcon.colcon_core.verb:set package 'mpc_nav_proj' build argument 'cmake_force_configure' from command line to 'False'
+[2.878s] Level 5:colcon.colcon_core.verb:set package 'mpc_nav_proj' build argument 'ament_cmake_args' from command line to 'None'
+[2.878s] Level 5:colcon.colcon_core.verb:set package 'mpc_nav_proj' build argument 'catkin_cmake_args' from command line to 'None'
+[2.878s] Level 5:colcon.colcon_core.verb:set package 'mpc_nav_proj' build argument 'catkin_skip_building_tests' from command line to 'False'
+[2.879s] DEBUG:colcon.colcon_core.verb:Building package 'mpc_nav_proj' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/suneerth/mpc_nav_proj_fixed/build/mpc_nav_proj', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/suneerth/mpc_nav_proj_fixed/install/mpc_nav_proj', 'merge_install': False, 'path': '/home/suneerth/mpc_nav_proj_fixed', 'symlink_install': False, 'test_result_base': None}
+[2.879s] INFO:colcon.colcon_core.executor:Executing jobs using 'parallel' executor
+[2.886s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:run_until_complete
+[2.887s] INFO:colcon.colcon_ros.task.ament_python.build:Building ROS package in '/home/suneerth/mpc_nav_proj_fixed' with build type 'ament_python'
+[2.888s] Level 1:colcon.colcon_core.shell:create_environment_hook('mpc_nav_proj', 'ament_prefix_path')
+[2.898s] INFO:colcon.colcon_core.plugin_system:Skipping extension 'colcon_core.shell.bat': Not used on non-Windows systems
+[2.899s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/suneerth/mpc_nav_proj_fixed/install/mpc_nav_proj/share/mpc_nav_proj/hook/ament_prefix_path.ps1'
+[2.901s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/suneerth/mpc_nav_proj_fixed/install/mpc_nav_proj/share/mpc_nav_proj/hook/ament_prefix_path.dsv'
+[2.904s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/suneerth/mpc_nav_proj_fixed/install/mpc_nav_proj/share/mpc_nav_proj/hook/ament_prefix_path.sh'
+[2.909s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[2.909s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[4.789s] INFO:colcon.colcon_core.task.python.build:Building Python package in '/home/suneerth/mpc_nav_proj_fixed'
+[4.790s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[4.790s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[7.249s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/suneerth/mpc_nav_proj_fixed': PYTHONPATH=/home/suneerth/mpc_nav_proj_fixed/build/mpc_nav_proj/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/suneerth/mpc_nav_proj_fixed/install/mpc_nav_proj/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base build/mpc_nav_proj build --build-base /home/suneerth/mpc_nav_proj_fixed/build/mpc_nav_proj/build install --record /home/suneerth/mpc_nav_proj_fixed/build/mpc_nav_proj/install.log --single-version-externally-managed install_data
+[9.267s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/suneerth/mpc_nav_proj_fixed' returned '0': PYTHONPATH=/home/suneerth/mpc_nav_proj_fixed/build/mpc_nav_proj/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/suneerth/mpc_nav_proj_fixed/install/mpc_nav_proj/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base build/mpc_nav_proj build --build-base /home/suneerth/mpc_nav_proj_fixed/build/mpc_nav_proj/build install --record /home/suneerth/mpc_nav_proj_fixed/build/mpc_nav_proj/install.log --single-version-externally-managed install_data
+[9.284s] Level 1:colcon.colcon_core.environment:checking '/home/suneerth/mpc_nav_proj_fixed/install/mpc_nav_proj' for CMake module files
+[9.286s] Level 1:colcon.colcon_core.environment:checking '/home/suneerth/mpc_nav_proj_fixed/install/mpc_nav_proj' for CMake config files
+[9.292s] Level 1:colcon.colcon_core.environment:checking '/home/suneerth/mpc_nav_proj_fixed/install/mpc_nav_proj/lib'
+[9.293s] Level 1:colcon.colcon_core.environment:checking '/home/suneerth/mpc_nav_proj_fixed/install/mpc_nav_proj/bin'
+[9.294s] Level 1:colcon.colcon_core.shell:create_environment_hook('mpc_nav_proj', 'path')
+[9.295s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/suneerth/mpc_nav_proj_fixed/install/mpc_nav_proj/share/mpc_nav_proj/hook/path.ps1'
+[9.297s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/suneerth/mpc_nav_proj_fixed/install/mpc_nav_proj/share/mpc_nav_proj/hook/path.dsv'
+[9.298s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/suneerth/mpc_nav_proj_fixed/install/mpc_nav_proj/share/mpc_nav_proj/hook/path.sh'
+[9.298s] Level 1:colcon.colcon_core.environment:checking '/home/suneerth/mpc_nav_proj_fixed/install/mpc_nav_proj/lib/pkgconfig/mpc_nav_proj.pc'
+[9.299s] Level 1:colcon.colcon_core.environment:checking '/home/suneerth/mpc_nav_proj_fixed/install/mpc_nav_proj/lib/python3.10/site-packages'
+[9.299s] Level 1:colcon.colcon_core.shell:create_environment_hook('mpc_nav_proj', 'pythonpath')
+[9.300s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/suneerth/mpc_nav_proj_fixed/install/mpc_nav_proj/share/mpc_nav_proj/hook/pythonpath.ps1'
+[9.301s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/suneerth/mpc_nav_proj_fixed/install/mpc_nav_proj/share/mpc_nav_proj/hook/pythonpath.dsv'
+[9.302s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/suneerth/mpc_nav_proj_fixed/install/mpc_nav_proj/share/mpc_nav_proj/hook/pythonpath.sh'
+[9.304s] Level 1:colcon.colcon_core.environment:checking '/home/suneerth/mpc_nav_proj_fixed/install/mpc_nav_proj/bin'
+[9.305s] Level 1:colcon.colcon_core.shell:create_environment_hook('mpc_nav_proj', 'pythonscriptspath')
+[9.308s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/suneerth/mpc_nav_proj_fixed/install/mpc_nav_proj/share/mpc_nav_proj/hook/pythonscriptspath.ps1'
+[9.310s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/suneerth/mpc_nav_proj_fixed/install/mpc_nav_proj/share/mpc_nav_proj/hook/pythonscriptspath.dsv'
+[9.311s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/suneerth/mpc_nav_proj_fixed/install/mpc_nav_proj/share/mpc_nav_proj/hook/pythonscriptspath.sh'
+[9.313s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(mpc_nav_proj)
+[9.314s] INFO:colcon.colcon_core.shell:Creating package script '/home/suneerth/mpc_nav_proj_fixed/install/mpc_nav_proj/share/mpc_nav_proj/package.ps1'
+[9.322s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/suneerth/mpc_nav_proj_fixed/install/mpc_nav_proj/share/mpc_nav_proj/package.dsv'
+[9.325s] INFO:colcon.colcon_core.shell:Creating package script '/home/suneerth/mpc_nav_proj_fixed/install/mpc_nav_proj/share/mpc_nav_proj/package.sh'
+[9.331s] INFO:colcon.colcon_core.shell:Creating package script '/home/suneerth/mpc_nav_proj_fixed/install/mpc_nav_proj/share/mpc_nav_proj/package.bash'
+[9.334s] INFO:colcon.colcon_core.shell:Creating package script '/home/suneerth/mpc_nav_proj_fixed/install/mpc_nav_proj/share/mpc_nav_proj/package.zsh'
+[9.339s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/suneerth/mpc_nav_proj_fixed/install/mpc_nav_proj/share/colcon-core/packages/mpc_nav_proj)
+[9.342s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:closing loop
+[9.343s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:loop closed
+[9.343s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:run_until_complete finished with '0'
+[9.343s] DEBUG:colcon.colcon_core.event_reactor:joining thread
+[9.459s] INFO:colcon.colcon_core.plugin_system:Skipping extension 'colcon_notification.desktop_notification.terminal_notifier': Not used on non-Darwin systems
+[9.459s] INFO:colcon.colcon_core.plugin_system:Skipping extension 'colcon_notification.desktop_notification.win32': Not used on non-Windows systems
+[9.460s] INFO:colcon.colcon_notification.desktop_notification:Sending desktop notification using 'notify2'
+[9.502s] DEBUG:colcon.colcon_core.event_reactor:joined thread
+[9.506s] INFO:colcon.colcon_core.shell:Creating prefix script '/home/suneerth/mpc_nav_proj_fixed/install/local_setup.ps1'
+[9.511s] INFO:colcon.colcon_core.shell:Creating prefix util module '/home/suneerth/mpc_nav_proj_fixed/install/_local_setup_util_ps1.py'
+[9.521s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/home/suneerth/mpc_nav_proj_fixed/install/setup.ps1'
+[9.532s] INFO:colcon.colcon_core.shell:Creating prefix script '/home/suneerth/mpc_nav_proj_fixed/install/local_setup.sh'
+[9.535s] INFO:colcon.colcon_core.shell:Creating prefix util module '/home/suneerth/mpc_nav_proj_fixed/install/_local_setup_util_sh.py'
+[9.539s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/home/suneerth/mpc_nav_proj_fixed/install/setup.sh'
+[9.546s] INFO:colcon.colcon_core.shell:Creating prefix script '/home/suneerth/mpc_nav_proj_fixed/install/local_setup.bash'
+[9.550s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/home/suneerth/mpc_nav_proj_fixed/install/setup.bash'
+[9.556s] INFO:colcon.colcon_core.shell:Creating prefix script '/home/suneerth/mpc_nav_proj_fixed/install/local_setup.zsh'
+[9.558s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/home/suneerth/mpc_nav_proj_fixed/install/setup.zsh'

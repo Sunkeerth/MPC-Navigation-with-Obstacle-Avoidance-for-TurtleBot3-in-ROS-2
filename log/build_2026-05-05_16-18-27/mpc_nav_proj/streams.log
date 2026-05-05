@@ -1,0 +1,34 @@
+[2.168s] Invoking command in '/home/suneerth/mpc_nav_proj_fixed/build/mpc_nav_proj': PYTHONPATH=/home/suneerth/mpc_nav_proj_fixed/build/mpc_nav_proj/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/suneerth/mpc_nav_proj_fixed/install/mpc_nav_proj/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --uninstall --editable --build-directory /home/suneerth/mpc_nav_proj_fixed/build/mpc_nav_proj/build
+[3.060s] running develop
+[3.836s] Invoked command in '/home/suneerth/mpc_nav_proj_fixed/build/mpc_nav_proj' returned '0': PYTHONPATH=/home/suneerth/mpc_nav_proj_fixed/build/mpc_nav_proj/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/suneerth/mpc_nav_proj_fixed/install/mpc_nav_proj/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --uninstall --editable --build-directory /home/suneerth/mpc_nav_proj_fixed/build/mpc_nav_proj/build
+[3.838s] Invoking command in '/home/suneerth/mpc_nav_proj_fixed': PYTHONPATH=/home/suneerth/mpc_nav_proj_fixed/build/mpc_nav_proj/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/suneerth/mpc_nav_proj_fixed/install/mpc_nav_proj/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base build/mpc_nav_proj build --build-base /home/suneerth/mpc_nav_proj_fixed/build/mpc_nav_proj/build install --record /home/suneerth/mpc_nav_proj_fixed/build/mpc_nav_proj/install.log --single-version-externally-managed install_data --force
+[4.649s] running egg_info
+[4.659s] writing manifest file 'build/mpc_nav_proj/mpc_nav_proj.egg-info/SOURCES.txt'
+[4.659s] running build
+[4.660s] running build_py
+[4.660s] creating /home/suneerth/mpc_nav_proj_fixed/build/mpc_nav_proj/build
+[4.660s] creating /home/suneerth/mpc_nav_proj_fixed/build/mpc_nav_proj/build/lib
+[4.660s] creating /home/suneerth/mpc_nav_proj_fixed/build/mpc_nav_proj/build/lib/mpc_nav_proj
+[4.661s] copying mpc_nav_proj/obstacle_avoidance.py -> /home/suneerth/mpc_nav_proj_fixed/build/mpc_nav_proj/build/lib/mpc_nav_proj
+[4.661s] copying mpc_nav_proj/dynamic_obstacle_spawner.py -> /home/suneerth/mpc_nav_proj_fixed/build/mpc_nav_proj/build/lib/mpc_nav_proj
+[4.661s] copying mpc_nav_proj/__init__.py -> /home/suneerth/mpc_nav_proj_fixed/build/mpc_nav_proj/build/lib/mpc_nav_proj
+[4.661s] copying mpc_nav_proj/path_smoother.py -> /home/suneerth/mpc_nav_proj_fixed/build/mpc_nav_proj/build/lib/mpc_nav_proj
+[4.661s] copying mpc_nav_proj/mpc_controller.py -> /home/suneerth/mpc_nav_proj_fixed/build/mpc_nav_proj/build/lib/mpc_nav_proj
+[4.661s] running install
+[4.663s] running install_lib
+[4.665s] creating /home/suneerth/mpc_nav_proj_fixed/install/mpc_nav_proj/lib/python3.10/site-packages/mpc_nav_proj
+[4.667s] byte-compiling /home/suneerth/mpc_nav_proj_fixed/install/mpc_nav_proj/lib/python3.10/site-packages/mpc_nav_proj/obstacle_avoidance.py to obstacle_avoidance.cpython-310.pyc
+[4.669s] byte-compiling /home/suneerth/mpc_nav_proj_fixed/install/mpc_nav_proj/lib/python3.10/site-packages/mpc_nav_proj/dynamic_obstacle_spawner.py to dynamic_obstacle_spawner.cpython-310.pyc
+[4.672s] byte-compiling /home/suneerth/mpc_nav_proj_fixed/install/mpc_nav_proj/lib/python3.10/site-packages/mpc_nav_proj/__init__.py to __init__.cpython-310.pyc
+[4.672s] byte-compiling /home/suneerth/mpc_nav_proj_fixed/install/mpc_nav_proj/lib/python3.10/site-packages/mpc_nav_proj/path_smoother.py to path_smoother.cpython-310.pyc
+[4.675s] byte-compiling /home/suneerth/mpc_nav_proj_fixed/install/mpc_nav_proj/lib/python3.10/site-packages/mpc_nav_proj/mpc_controller.py to mpc_controller.cpython-310.pyc
+[4.680s] running install_data
+[4.680s] copying resource/mpc_nav_proj -> /home/suneerth/mpc_nav_proj_fixed/install/mpc_nav_proj/share/ament_index/resource_index/packages
+[4.681s] copying package.xml -> /home/suneerth/mpc_nav_proj_fixed/install/mpc_nav_proj/share/mpc_nav_proj
+[4.681s] copying launch/mpc_nav.launch.py -> /home/suneerth/mpc_nav_proj_fixed/install/mpc_nav_proj/share/mpc_nav_proj/launch
+[4.682s] copying waypoints/waypoints.yaml -> /home/suneerth/mpc_nav_proj_fixed/install/mpc_nav_proj/share/mpc_nav_proj/waypoints
+[4.682s] running install_egg_info
+[4.686s] Copying build/mpc_nav_proj/mpc_nav_proj.egg-info to /home/suneerth/mpc_nav_proj_fixed/install/mpc_nav_proj/lib/python3.10/site-packages/mpc_nav_proj-0.1.0-py3.10.egg-info
+[4.688s] running install_scripts
+[4.739s] writing list of installed files to '/home/suneerth/mpc_nav_proj_fixed/build/mpc_nav_proj/install.log'
+[4.794s] Invoked command in '/home/suneerth/mpc_nav_proj_fixed' returned '0': PYTHONPATH=/home/suneerth/mpc_nav_proj_fixed/build/mpc_nav_proj/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/suneerth/mpc_nav_proj_fixed/install/mpc_nav_proj/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base build/mpc_nav_proj build --build-base /home/suneerth/mpc_nav_proj_fixed/build/mpc_nav_proj/build install --record /home/suneerth/mpc_nav_proj_fixed/build/mpc_nav_proj/install.log --single-version-externally-managed install_data --force

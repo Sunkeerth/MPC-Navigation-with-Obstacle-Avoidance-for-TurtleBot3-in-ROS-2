@@ -1,0 +1,16 @@
+running develop
+running egg_info
+creating mpc_nav_proj.egg-info
+writing manifest file 'mpc_nav_proj.egg-info/SOURCES.txt'
+writing manifest file 'mpc_nav_proj.egg-info/SOURCES.txt'
+running build_ext
+running symlink_data
+creating /home/suneerth/mpc_nav_proj_fixed/install/mpc_nav_proj/share/ament_index
+creating /home/suneerth/mpc_nav_proj_fixed/install/mpc_nav_proj/share/ament_index/resource_index
+creating /home/suneerth/mpc_nav_proj_fixed/install/mpc_nav_proj/share/ament_index/resource_index/packages
+symbolically linking /home/suneerth/mpc_nav_proj_fixed/build/mpc_nav_proj/resource/mpc_nav_proj -> /home/suneerth/mpc_nav_proj_fixed/install/mpc_nav_proj/share/ament_index/resource_index/packages
+symbolically linking /home/suneerth/mpc_nav_proj_fixed/build/mpc_nav_proj/package.xml -> /home/suneerth/mpc_nav_proj_fixed/install/mpc_nav_proj/share/mpc_nav_proj
+creating /home/suneerth/mpc_nav_proj_fixed/install/mpc_nav_proj/share/mpc_nav_proj/launch
+symbolically linking /home/suneerth/mpc_nav_proj_fixed/build/mpc_nav_proj/launch/mpc_nav.launch.py -> /home/suneerth/mpc_nav_proj_fixed/install/mpc_nav_proj/share/mpc_nav_proj/launch
+creating /home/suneerth/mpc_nav_proj_fixed/install/mpc_nav_proj/share/mpc_nav_proj/waypoints
+symbolically linking /home/suneerth/mpc_nav_proj_fixed/build/mpc_nav_proj/waypoints/waypoints.yaml -> /home/suneerth/mpc_nav_proj_fixed/install/mpc_nav_proj/share/mpc_nav_proj/waypoints

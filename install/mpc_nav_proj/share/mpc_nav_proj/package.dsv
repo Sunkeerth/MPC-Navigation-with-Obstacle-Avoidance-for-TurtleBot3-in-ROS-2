@@ -1,0 +1,12 @@
+source;share/mpc_nav_proj/hook/path.ps1
+source;share/mpc_nav_proj/hook/path.dsv
+source;share/mpc_nav_proj/hook/path.sh
+source;share/mpc_nav_proj/hook/pythonpath.ps1
+source;share/mpc_nav_proj/hook/pythonpath.dsv
+source;share/mpc_nav_proj/hook/pythonpath.sh
+source;share/mpc_nav_proj/hook/pythonscriptspath.ps1
+source;share/mpc_nav_proj/hook/pythonscriptspath.dsv
+source;share/mpc_nav_proj/hook/pythonscriptspath.sh
+source;share/mpc_nav_proj/hook/ament_prefix_path.ps1
+source;share/mpc_nav_proj/hook/ament_prefix_path.dsv
+source;share/mpc_nav_proj/hook/ament_prefix_path.sh

@@ -1,0 +1,12 @@
+running egg_info
+writing manifest file 'build/mpc_nav_proj/mpc_nav_proj.egg-info/SOURCES.txt'
+running build
+running build_py
+running install
+running install_lib
+running install_data
+running install_egg_info
+removing '/home/suneerth/mpc_nav_proj_fixed/install/mpc_nav_proj/lib/python3.10/site-packages/mpc_nav_proj-0.1.0-py3.10.egg-info' (and everything under it)
+Copying build/mpc_nav_proj/mpc_nav_proj.egg-info to /home/suneerth/mpc_nav_proj_fixed/install/mpc_nav_proj/lib/python3.10/site-packages/mpc_nav_proj-0.1.0-py3.10.egg-info
+running install_scripts
+writing list of installed files to '/home/suneerth/mpc_nav_proj_fixed/build/mpc_nav_proj/install.log'
